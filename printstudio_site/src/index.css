@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&family=Bebas+Neue&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #ffffff;
+  --surface: #f2f5f9;
+  --surface-2: #e8eef7;
+  --line: #d7e0ec;
+  --ink: #0a2342;
+  --muted: #4c5f7d;
+  --navy: #0a2342;
+  --yellow: #ffc400;
+  --magenta: #e91e8c;
+  --cyan: #00b7e8;
+  --green: #25d366;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #ffffff;
+    --surface: #f2f5f9;
+    --surface-2: #e8eef7;
+    --line: #d7e0ec;
+    --ink: #0a2342;
+    --muted: #4c5f7d;
+    --navy: #0a2342;
+    --yellow: #ffc400;
+    --magenta: #e91e8c;
+    --cyan: #00b7e8;
+  }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'Archivo', system-ui, sans-serif; }
+.font-display { font-family: 'Bebas Neue', 'Archivo', sans-serif; letter-spacing: .02em; }
+.text-balance { text-wrap: balance; }
+.stripe { background: linear-gradient(90deg, var(--yellow) 0 33%, var(--magenta) 33% 66%, var(--cyan) 66% 100%); }
+::selection { background: var(--yellow); color: #0a2342; }
